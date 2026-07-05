@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Dericat Yundika Almiadi — Portofolio</title>
+<meta name="description" content="Portofolio mahasiswa Informatika — pengembangan web & aplikasi, analisis data, dan jaringan/keamanan siber. Terbuka untuk kesempatan magang IT." />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="scan-overlay" aria-hidden="true"></div>
+
+<nav class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a href="#home" class="nav-brand">~/dericat</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Buka menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about"><span class="idx">01</span>tentang</a></li>
+      <li><a href="#skills"><span class="idx">02</span>keahlian</a></li>
+      <li><a href="#projects"><span class="idx">03</span>proyek</a></li>
+      <li><a href="#education"><span class="idx">04</span>edukasi</a></li>
+      <li><a href="#contact" class="nav-cta"><span class="idx">05</span>kontak</a></li>
+    </ul>
+  </div>
+</nav>
+
+<canvas id="netCanvas" class="net-canvas" aria-hidden="true"></canvas>
+
+<main>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-inner">
+      <p class="eyebrow">$ whoami</p>
+      <h1 class="hero-title">
+        Dericat Yundika Almiadi
+      </h1>
+      <p class="hero-role"><span id="typedRole" class="typed"></span><span class="cursor">_</span></p>
+      <p class="hero-desc">
+        Mahasiswa Informatika yang membangun sistem dari kode sampai koneksi —
+        aplikasi Android, analisis data, hingga jaringan &amp; keamanan siber.
+        Siap terjun sebagai <strong>intern IT</strong> dan belajar cepat di lapangan.
+      </p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary">Lihat proyek</a>
+        <a href="assets/CV-Dericat-Yundika-Almiadi.pdf" class="btn btn-ghost" download>Unduh CV</a>
+      </div>
+      <div class="hero-meta">
+        <div class="meta-item"><span class="meta-label">status</span><span class="meta-value ok">● terbuka untuk magang
+● terbuka untuk kolaborasi proyek
+● terbuka untuk freelance</span></div>
+        <div class="meta-item"><span class="meta-label">lokasi</span><span class="meta-value">Riau, Indonesia</span></div>
+        <div class="meta-item"><span class="meta-label">fokus</span><span class="meta-value">Web · Mobile · Data · Jaringan</span></div>
+      </div>
+    </div>
+    <div class="scroll-hint" aria-hidden="true">
+      <span>scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section" id="about">
+    <div class="section-inner">
+      <p class="eyebrow">01 · tentang</p>
+      <h2 class="section-title">Latar belakang singkat</h2>
+      <div class="about-grid">
+        <p class="about-text">
+          Saya mahasiswa program studi Informatika yang tertarik pada pengembangan
+          perangkat lunak secara menyeluruh — mulai dari merancang antarmuka, menulis
+          logika back-end, mengelola basis data, sampai memahami bagaimana data
+          bergerak aman melewati jaringan. Pengalaman saya mencakup pengembangan
+          aplikasi Android berbasis Firebase, analisis data eksploratif menggunakan
+          Python, penulisan dokumentasi teknis, serta praktik lapangan (Kerja Praktik)
+          dalam pengembangan sistem pembelajaran berbasis web.
+        </p>
+        <div class="about-log">
+          <p class="log-title">// log singkat</p>
+          <ul class="log-list">
+            <li><span class="log-tag">build</span> Aplikasi Android "The Kitchen" — resep &amp; manajemen dapur, Firebase Auth + Firestore, role user &amp; admin</li>
+            <li><span class="log-tag">analyze</span> EDA &amp; pembersihan data cuaca Australia (weatherAUS) dengan Python</li>
+            <li><span class="log-tag">deploy</span> Kerja Praktik: pengembangan website pembelajaran berbasis game edukasi</li>
+            <li><span class="log-tag">secure</span> Modul pembelajaran Jaringan &amp; Keamanan Jaringan, referensi akademik terverifikasi</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="section section-alt" id="skills">
+    <div class="section-inner">
+      <p class="eyebrow">02 · keahlian</p>
+      <h2 class="section-title">Signal keahlian</h2>
+      <p class="section-sub">Diukur seperti kekuatan sinyal — semakin penuh, semakin sering dipakai di proyek nyata.</p>
+
+      <div class="skills-grid">
+
+        <div class="skill-group">
+          <h3 class="skill-group-title">Pengembangan</h3>
+          <div class="skill-row"><span class="skill-name">HTML / CSS / JavaScript</span><span class="signal" data-level="4"><i></i><i></i><i></i><i></i><i></i></span></div>
+          <div class="skill-row"><span class="skill-name">Java (Android)</span><span class="signal" data-level="4"><i></i><i></i><i></i><i></i><i></i></span></div>
+          <div class="skill-row"><span class="skill-name">Firebase (Auth &amp; Firestore)</span><span class="signal" data-level="4"><i></i><i></i><i></i><i></i><i></i></span></div>
+          <div class="skill-row"><span class="skill-name">PHP / MySQL</span><span class="signal" data-level="3"><i></i><i></i><i></i><i></i><i></i></span></div>
+        </div>
+
+        <div class="skill-group">
+          <h3 class="skill-group-title">Data &amp; Analisis</h3>
+          <div class="skill-row"><span class="skill-name">Python (Pandas, NumPy)</span><span class="signal" data-level="4"><i></i><i></i><i></i><i></i><i></i></span></div>
+          <div class="skill-row"><span class="skill-name">EDA &amp; Data Cleaning</span><span class="signal" data-level="4"><i></i><i></i><i></i><i></i><i></i></span></div>
+          <div class="skill-row"><span class="skill-name">Visualisasi Data</span><span class="signal" data-level="3"><i></i><i></i><i></i><i></i><i></i></span></div>
+        </div>
+
+        <div class="skill-group">
+          <h3 class="skill-group-title">Jaringan &amp; Keamanan</h3>
+          <div class="skill-row"><span class="skill-name">Dasar Jaringan Komputer</span><span class="signal" data-level="4"><i></i><i></i><i></i><i></i><i></i></span></div>
+          <div class="skill-row"><span class="skill-name">Konsep Keamanan Siber</span><span class="signal" data-level="3"><i></i><i></i><i></i><i></i><i></i></span></div>
+          <div class="skill-row"><span class="skill-name">Enkripsi &amp; Kriptografi</span><span class="signal" data-level="2"><i></i><i></i><i></i><i></i><i></i></span></div>
+          <div class="skill-row"><span class="skill-name">Pengujian Perangkat Lunak</span><span class="signal" data-level="3"><i></i><i></i><i></i><i></i><i></i></span></div>
+        </div>
+
+        <div class="skill-group">
+          <h3 class="skill-group-title">Alat &amp; Cara Kerja</h3>
+          <div class="skill-row"><span class="skill-name">Git &amp; GitHub</span><span class="signal" data-level="3"><i></i><i></i><i></i><i></i><i></i></span></div>
+          <div class="skill-row"><span class="skill-name">Android Studio</span><span class="signal" data-level="4"><i></i><i></i><i></i><i></i><i></i></span></div>
+          <div class="skill-row"><span class="skill-name">Dokumentasi Teknis</span><span class="signal" data-level="4"><i></i><i></i><i></i><i></i><i></i></span></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="section" id="projects">
+    <div class="section-inner">
+      <p class="eyebrow">03 · proyek</p>
+      <h2 class="section-title">Proyek terpilih</h2>
+
+      <div class="projects-grid">
+
+        <article class="project-card">
+          <div class="project-top">
+            <span class="project-tag">Mobile · Firebase</span>
+            <span class="project-year">2025</span>
+          </div>
+          <h3 class="project-name">The Kitchen</h3>
+          <p class="project-desc">
+            Aplikasi Android untuk menjelajah dan mengelola resep dengan dua peran
+            pengguna (user &amp; admin). Autentikasi dan basis data ditangani penuh
+            oleh Firebase Authentication dan Firestore, dengan alur CRUD resep,
+            manajemen favorit, dan panel admin untuk moderasi konten.
+          </p>
+          <ul class="project-stack">
+            <li>Java</li><li>Android Studio</li><li>Firebase Auth</li><li>Firestore</li>
+          </ul>
+          <div class="project-links">
+            <a href="#" class="project-link">Kode →</a>
+            <a href="#" class="project-link">Demo →</a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-top">
+            <span class="project-tag">Web · Kerja Praktik</span>
+            <span class="project-year">2025</span>
+          </div>
+          <h3 class="project-name">Website Pembelajaran Berbasis Game Edukasi</h3>
+          <p class="project-desc">
+            Proyek Kerja Praktik: merancang dan membangun platform belajar berbasis
+            web yang mengintegrasikan elemen permainan edukatif untuk meningkatkan
+            keterlibatan siswa sekolah dasar.
+          </p>
+          <ul class="project-stack">
+            <li>HTML/CSS/JS</li><li>PHP</li><li>MySQL</li>
+          </ul>
+          <div class="project-links">
+            <a href="#" class="project-link">Laporan →</a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-top">
+            <span class="project-tag">Data Analysis</span>
+            <span class="project-year">2025</span>
+          </div>
+          <h3 class="project-name">Analisis Data Cuaca Australia</h3>
+          <p class="project-desc">
+            Proses EDA dan data cleaning menyeluruh pada dataset weatherAUS,
+            mencakup penanganan missing value, deteksi outlier, dan visualisasi
+            pola cuaca, disusun menjadi laporan terstruktur.
+          </p>
+          <ul class="project-stack">
+            <li>Python</li><li>Pandas</li><li>Matplotlib</li>
+          </ul>
+          <div class="project-links">
+            <a href="#" class="project-link">Laporan →</a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-top">
+            <span class="project-tag">Riset · Keamanan Jaringan</span>
+            <span class="project-year">2025</span>
+          </div>
+          <h3 class="project-name">Modul Jaringan &amp; Keamanan Jaringan</h3>
+          <p class="project-desc">
+            Modul pembelajaran mandiri berisi dua topik inti jaringan komputer dan
+            keamanan siber, dilengkapi diagram kustom dan lebih dari 20 referensi
+            akademik bergaya APA.
+          </p>
+          <ul class="project-stack">
+            <li>Riset</li><li>Dokumentasi</li><li>Diagram</li>
+          </ul>
+          <div class="project-links">
+            <a href="#" class="project-link">Dokumen →</a>
+          </div>
+        </article>
+
+        <article class="project-card project-card-media">
+          <div class="project-top">
+            <span class="project-tag">Server · Self-Hosted Cloud</span>
+            <span class="project-year">2025</span>
+          </div>
+          <h3 class="project-name">Cloud Storage — NextCloud</h3>
+          <img
+            src="assets/nextcloud-screenshot.png"
+            alt="Tampilan aplikasi cloud storage NextCloud"
+            class="project-img"
+            loading="lazy"
+          />
+          <p class="project-desc">
+            Membangun dan mengonfigurasi layanan cloud storage pribadi menggunakan
+            NextCloud, mencakup instalasi server, pengaturan akses pengguna, dan
+            sinkronisasi file — dapat diakses secara online.
+          </p>
+          <ul class="project-stack">
+            <li>NextCloud</li><li>Linux Server</li><li>Self-Hosting</li>
+          </ul>
+          <div class="project-links">
+            <a href="https://cloud.richkom.online" target="_blank" rel="noopener" class="project-link">Kunjungi →</a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-top">
+            <span class="project-tag">Web · E-Commerce</span>
+            <span class="project-year">2025</span>
+          </div>
+          <h3 class="project-name">LaVidaCoffee</h3>
+          <p class="project-desc">
+            Website untuk coffee shop "LaVidaCoffee" — menampilkan menu, profil
+            usaha, dan informasi pemesanan dalam tampilan yang hangat dan mudah
+            dinavigasi oleh pelanggan.
+          </p>
+          <ul class="project-stack">
+            <li>HTML/CSS/JS</li><li>PHP</li><li>MySQL</li>
+          </ul>
+          <div class="project-links">
+            <a href="#" class="project-link">Kode →</a>
+            <a href="#" class="project-link">Demo →</a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section class="section section-alt" id="education">
+    <div class="section-inner">
+      <p class="eyebrow">04 · edukasi</p>
+      <h2 class="section-title">Riwayat pendidikan</h2>
+
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <p class="timeline-date">2023 — sekarang</p>
+            <h3 class="timeline-title">S1 Informatika</h3>
+            <p class="timeline-sub">Fokus: pengembangan perangkat lunak, basis data, jaringan komputer</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <p class="timeline-date">2025</p>
+            <h3 class="timeline-title">Kerja Praktik — Website Pembelajaran Berbasis Game Edukasi</h3>
+            <p class="timeline-sub">Pengembangan website pembelajaran berbasis game edukasi untuk siswa sekolah dasar</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section" id="contact">
+    <div class="section-inner contact-inner">
+      <p class="eyebrow">05 · kontak</p>
+      <h2 class="section-title">Mari terhubung</h2>
+      <p class="section-sub">
+        Terbuka untuk peluang magang IT, kolaborasi proyek, atau sekadar diskusi teknis.
+      </p>
+      <div class="contact-grid">
+        <a href="mailto:nama@email.com" class="contact-card">
+          <span class="contact-label">email</span>
+          <span class="contact-value">rickarditsuport@gmail.com</span>
+        </a>
+        <a href="https://github.com/username" target="_blank" rel="noopener" class="contact-card">
+          <span class="contact-label">github</span>
+          <span class="contact-value">github.com/richy25-g</span>
+        </a>
+        <a href="https://linkedin.com/in/username" target="_blank" rel="noopener" class="contact-card">
+          <span class="contact-label">linkedin</span>
+          <span class="contact-value">-</span>
+        </a>
+        <a href="https://wa.me/62xxxxxxxxxx" target="_blank" rel="noopener" class="contact-card">
+          <span class="contact-label">whatsapp</span>
+          <span class="contact-value">+621939163330</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <p>© <span id="year"></span> Dericat Yundika Almiadi — dibangun dengan HTML, CSS &amp; JavaScript murni.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
